@@ -12,6 +12,12 @@ Spotify is selected by default. Click **Change source** before connecting to cho
 
 **Tools/Check.cmd** runs offline tests. **Tools/Audio-Check.cmd** tests playback locally without a bot token. See README.txt in the portable folder for audio setup.
 
+## Screen sharing and diagnostics
+
+When a virtual cable is reserved for Windows calls and no other output is available, choose **Fix call output** to temporarily move calls to the displayed device. VoiceLink retries if an output becomes busy. Pause playback if you see **Mute unconfirmed**.
+
+For troubleshooting, enable **Settings → Diagnostics → Collect local diagnostics** before reproducing a problem. Preview the report and use **Export JSON** to save a copy. Collection is optional and reports stay on your PC unless you share them.
+
 ## Updates
 
 The desktop app checks for updates at launch. Choose **Install update** or **Later**. Click **Check for updates** to check manually. A successful check with no newer version shows **No updates available**. Restart when ready to end the current session.
